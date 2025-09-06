@@ -107,7 +107,7 @@ The approach? **Think first, code smart.** Instead of jumping straight into deve
 - **Render deployment strategy** with separate static site and web service configurations
 - **Custom domain setup** using Name.com 
 - **Zero-dependency approach** wherever possible for optimal performance
-- - **Custom admin analytics dashboard** for real-time app monitoring
+- **Custom admin analytics dashboard** for real-time app monitoring
 
 ### Built with Modern Excellence
 
